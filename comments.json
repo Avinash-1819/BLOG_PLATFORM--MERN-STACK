@@ -1,0 +1,58 @@
+[
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439031"},
+    "blog": {"$oid": "507f1f77bcf86cd799439021"},
+    "user": {"$oid": "507f1f77bcf86cd799439013"},
+    "comment": "Great introduction to MERN stack! This really helped me understand how all the pieces fit together.",
+    "createdAt": {"$date": "2024-01-20T12:30:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439032"},
+    "blog": {"$oid": "507f1f77bcf86cd799439021"},
+    "user": {"$oid": "507f1f77bcf86cd799439014"},
+    "comment": "I've been using MERN for a year now and this article perfectly captures why it's such a powerful stack.",
+    "createdAt": {"$date": "2024-01-20T15:45:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439033"},
+    "blog": {"$oid": "507f1f77bcf86cd799439022"},
+    "user": {"$oid": "507f1f77bcf86cd799439012"},
+    "comment": "The AI developments in 2024 have been incredible. Looking forward to seeing how these technologies evolve.",
+    "createdAt": {"$date": "2024-01-21T16:20:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439034"},
+    "blog": {"$oid": "507f1f77bcf86cd799439022"},
+    "user": {"$oid": "507f1f77bcf86cd799439015"},
+    "comment": "Excellent overview of AI trends. The healthcare applications are particularly exciting.",
+    "createdAt": {"$date": "2024-01-21T18:10:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439035"},
+    "blog": {"$oid": "507f1f77bcf86cd799439023"},
+    "user": {"$oid": "507f1f77bcf86cd799439013"},
+    "comment": "Security is so important and often overlooked. Thanks for highlighting these best practices.",
+    "createdAt": {"$date": "2024-01-22T11:00:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439036"},
+    "blog": {"$oid": "507f1f77bcf86cd799439023"},
+    "user": {"$oid": "507f1f77bcf86cd799439012"},
+    "comment": "Multi-factor authentication has saved our company multiple times. Can't stress its importance enough.",
+    "createdAt": {"$date": "2024-01-22T13:25:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439037"},
+    "blog": {"$oid": "507f1f77bcf86cd799439024"},
+    "user": {"$oid": "507f1f77bcf86cd799439014"},
+    "comment": "Our company just migrated to AWS and the scalability benefits are amazing. Great article!",
+    "createdAt": {"$date": "2024-01-23T14:15:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439038"},
+    "blog": {"$oid": "507f1f77bcf86cd799439025"},
+    "user": {"$oid": "507f1f77bcf86cd799439015"},
+    "comment": "The web development landscape changes so fast. This article does a great job of summarizing current trends.",
+    "createdAt": {"$date": "2024-01-24T17:30:00.000Z"}
+  }
+]

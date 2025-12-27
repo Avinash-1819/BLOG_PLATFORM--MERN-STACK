@@ -1,0 +1,42 @@
+[
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439011"},
+    "name": "Admin User",
+    "email": "admin@blogplatform.com",
+    "password": "$2a$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewdBPj/RK.s5uIoO",
+    "role": "admin",
+    "createdAt": {"$date": "2024-01-15T08:00:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439012"},
+    "name": "Paul Johnson",
+    "email": "paul123@gmail.com",
+    "password": "$2a$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "user",
+    "createdAt": {"$date": "2024-01-16T10:30:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439013"},
+    "name": "John Doe",
+    "email": "john.doe@gmail.com",
+    "password": "$2a$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewdBPj/RK.s5uIoO",
+    "role": "user",
+    "createdAt": {"$date": "2024-01-17T14:15:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439014"},
+    "name": "Alice Writer",
+    "email": "alice.writer@gmail.com",
+    "password": "$2a$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "user",
+    "createdAt": {"$date": "2024-01-18T09:45:00.000Z"}
+  },
+  {
+    "_id": {"$oid": "507f1f77bcf86cd799439015"},
+    "name": "Sarah Tech",
+    "email": "sarah.tech@outlook.com",
+    "password": "$2a$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewdBPj/RK.s5uIoO",
+    "role": "user",
+    "createdAt": {"$date": "2024-01-19T16:20:00.000Z"}
+  }
+]
